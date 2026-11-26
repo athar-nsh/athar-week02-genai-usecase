@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or refer to this work, please cite it as below."
+title: "KnowBridge: A Departmental Generative AI-Assisted Knowledge Engineering Use Case, Initial Pilot in CS461 Intelligent Systems"
+abstract: "Two-page use-case brief for a generative-AI teaching assistant in CS461 Intelligent Systems at Matrouh University: the problem, why generative AI fits, risks, and institutional data that must stay in-house. ITI Athar initiative, Week 2."
+authors:
+  - family-names: "El-Shoafy"
+    given-names: "Noha Abd El-Kader"
+    affiliation: "Faculty of Computers and Artificial Intelligence, Matrouh University, Egypt"
+type: software
+version: "1.0"
+date-released: "2026-11-20"
+license: CC-BY-4.0
+repository-code: "https://github.com/athar-nsh/athar-week02-genai-usecase"
+keywords:
+  - generative-ai
+  - education
+  - knowledge-engineering
+  - knowbridge
+  - iti-athar
